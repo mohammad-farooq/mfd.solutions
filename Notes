@@ -1,0 +1,106 @@
+
+
+
+
+
+Notes for macbook 
+
+git log --oneline -10      # Recent commits
+git branch                 # Show local branches
+git remote -v              # Show GitHub remote
+
+git pull origin main
+
+git add .
+git commit -m "Describe your changes"
+git push origin main
+
+git status
+git diff
+
+
+# save and push changes to GitHub
+git add .
+git commit -m "Describe your changes"
+git push origin main
+
+
+# git commit
+git commit -m "Updated website design"
+
+# Open Project
+code .
+
+# Install Dependencies
+npm install
+
+# Run Project
+npm run dev
+
+# Stop Project
+Ctrl + C
+
+# Check Git Status
+git status
+
+# Download Latest Code
+git pull
+
+# Add Changes
+git add .
+
+# Save Changes
+git commit -m "Updated code"
+
+# Upload to GitHub
+git push
+
+# Production Build
+npm run build
+
+
+--------------------------------------------------------------------------------------------------------------
+----------First Prompts on cloud ----------
+
+please review attached these 3 files of my static website and complete the below points.
+
+1- Make this website with RTL and LTR, with both version English and Arabic and translate contents in Arabic also.
+
+2- import this font for Arabic version:   @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@100..900&display=swap');
+
+3- Review footer of this  website also from this Link:  https://mohammad-farooq.github.io/profile/  and make the same footer in my index.html with full footer contents because this is also my website.
+
+
+
+--------------------------------------------------------------------------------------------------------------
+
+--------Second Prompts on cloud -------------
+
+please review  these 3 files which you have made, of my static website and complete the below points.
+
+1- please Markup (Design) one more page, the page name is "Portfolio" 
+2- Portfolio page i want below points.
+
+add same Navbar. but when user click any menu except "Portfolio" it should link to index page and go to section, which user will have clicked.
+header section with banner, tittle and few contents.
+
+Portfolio section, and in this Portfolio section add my work image from below links as thumbnail with mouse hover effect, and when user click on the image it should open my behance work with the same link.
+
+https://www.behance.net/gallery/259076235/SharePoint-Individuals-Sector
+https://www.behance.net/gallery/259076235/SharePoint-Individuals-Sector
+https://www.behance.net/gallery/259074869/Teknksa-Website
+https://www.behance.net/gallery/259075421/SharePoint-Cyber-Security
+https://www.behance.net/gallery/218282579/yallafixitae
+https://www.behance.net/gallery/153769761/Maharah-Website-with-WordPress-2022-(Arabic-Version)
+https://www.behance.net/gallery/218283841/Ayadi-academy
+https://www.behance.net/gallery/218281943/Teknksa
+
+3-Footer section, and keep same footer as in index page.
+
+4-  Please find below more changes for Index.html page, 
+- Replace in Portfolio section all current images and change to above from behance link.
+- Add button "View More" and link to Portfolio page instead of FIGMA button.
+- change my mobile number +966 570 849 844 and link for whatsapp too. 
+- change email: (mohammadfarooq.works@gmail.com) in contact section and footer section.
+
+--------------------------------------------------------------------------------------------------
