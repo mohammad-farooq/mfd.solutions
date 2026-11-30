@@ -245,6 +245,8 @@ const AR_TEXT = {
   "Cloud Migrations": "عمليات انتقال سحابي",
   "How I Work": "كيف أعمل",
   "My Process": "منهجية عملي",
+  "A Clear View of Every Phase": "نظرة واضحة على كل مرحلة",
+  "Follow the project journey from the first conversation through launch and ongoing support.": "تابع رحلة المشروع من أول محادثة وحتى الإطلاق والدعم المستمر.",
   "A proven approach that ensures your project is delivered on time and on budget.": "منهج مجرّب يضمن تسليم مشروعك في وقته وضمن ميزانيته.",
   "Discover": "الاستكشاف",
   "We discuss your goals, challenges, and vision to understand exactly what you need.": "نناقش أهدافك وتحدياتك ورؤيتك لنفهم احتياجك بدقة.",
