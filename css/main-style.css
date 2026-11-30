@@ -2028,7 +2028,7 @@
   /* ================= PORTFOLIO PAGE: BANNER ================= */
   .page-hero {
     position: relative; overflow: hidden; color: #fff; background: #0a0f1e;
-    padding: 138px 24px 72px;
+    padding: 108px 24px 40px;
   }
   .page-hero-bg {
     position: absolute; inset: 0; z-index: 0;
@@ -2055,7 +2055,7 @@
     animation: gradientShift 6s ease infinite;
   }
   .page-hero-text { max-width: 680px; font-size: 1.1rem; color: #e2e8f0; margin-bottom: 8px; }
-  .page-hero-stats { display: flex; flex-wrap: wrap; gap: 16px; margin: 30px 0 34px; }
+  .page-hero-stats { display: flex; flex-wrap: wrap; gap: 16px; margin: 20px 0 24px; }
   .ph-stat {
     padding: 16px 26px; border-radius: 16px; min-width: 150px;
     background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16);
@@ -2074,7 +2074,7 @@
   @media (max-width: 1000px) { .pf-page .portfolio-grid { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 720px) {
     .pf-page .portfolio-grid { grid-template-columns: 1fr; }
-    .page-hero { padding: 112px 20px 56px; }
+    .page-hero { padding: 88px 20px 32px; }
     .pf-page .portfolio-item { height: 300px; }
   }
 
@@ -2306,3 +2306,38 @@
     .testimonial-card, .faq-item, .contact-form {
       border-radius: 14px;
     }
+
+  #testimonials {
+    background: linear-gradient(145deg, #ffffff, #f1f5f2);
+    color: #17211f;
+  }
+  #testimonials .section-head h2 {
+    background: linear-gradient(120deg, #1f4d46, #00aadb, #b88a44);
+    background-clip: text;
+    -webkit-background-clip: text;
+  }
+  #testimonials .section-head p { color: #66736f; }
+  #testimonials .section-head .eyebrow {
+    background: rgba(0,170,219,0.1);
+    border-color: rgba(0,170,219,0.28);
+    color: #007fa4;
+  }
+  #testimonials .testimonial-card {
+    color: #17211f;
+    background: #ffffff;
+    border-color: #e3ebe7;
+    box-shadow: 0 10px 28px rgba(23,33,31,0.08);
+  }
+  #testimonials .testimonial-card:hover {
+    background: #f2fbfc;
+    border-color: rgba(0,170,219,0.45);
+    box-shadow: 0 16px 36px rgba(23,33,31,0.12);
+  }
+  #testimonials .testimonial-text { color: #52605b; }
+  #testimonials .testimonial-author p { color: #66736f; }
+  #testimonials .testimonial-arrow {
+    color: #1f4d46;
+    background: #ffffff;
+    border-color: #d9e2dd;
+  }
+  #testimonials .testimonial-dot { background: #cbd6d1; }
