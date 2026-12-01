@@ -771,7 +771,7 @@
   #services { background: linear-gradient(180deg, #f8fafc 0%, #eef4ff 50%, #f8fafc 100%); }
   .services-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 28px; position: relative; z-index: 2;
   }
   .service-card {
