@@ -1806,7 +1806,7 @@
   }
   .whatsapp-float .wa-btn {
     width: 60px; height: 60px; border-radius: 50%;
-    background: linear-gradient(135deg, #25D366, #128C7E);
+    background: linear-gradient(135deg, #25D366, #25d366);
     display: flex; align-items: center; justify-content: center;
     color: #fff; font-size: 1.8rem;
     box-shadow: 0 10px 30px rgba(37,211,102,0.5);
@@ -1859,7 +1859,7 @@
   }
   .wa-chat-popup.show { opacity: 1; pointer-events: auto; transform: translateY(0) scale(1); }
   .wa-chat-head {
-    background: linear-gradient(135deg, #25D366, #128C7E);
+    background: linear-gradient(135deg, #25D366, #25d366);
     color: #fff; padding: 16px 18px;
     display: flex; align-items: center; gap: 12px;
     position: relative;
