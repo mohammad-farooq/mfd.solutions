@@ -1859,7 +1859,7 @@
   }
   .wa-chat-popup.show { opacity: 1; pointer-events: auto; transform: translateY(0) scale(1); }
   .wa-chat-head {
-    background: linear-gradient(135deg, #25D366, #25d366);
+    background: linear-gradient(135deg, #25D366, #128C7E);
     color: #fff; padding: 16px 18px;
     display: flex; align-items: center; gap: 12px;
     position: relative;
